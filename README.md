@@ -1,3 +1,3 @@
-1-4x Bananas
+1x Bananas
 A handfull of blueberies ig + 2
 
